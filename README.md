@@ -1,4 +1,4 @@
-![xenkrypt_banner](https://raw.githubusercontent.com/xenkrypt/xenkrypt/main/xenkrypt_banner.gif?v=2)
+![xenkrypt_banner](https://raw.githubusercontent.com/xenkrypt/xenkrypt/main/xenkrypt_banner.gif)
 
 change itself is the only constant.
 ---
